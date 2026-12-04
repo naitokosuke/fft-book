@@ -2,10 +2,11 @@ import { voidVue } from "@void/vue/plugin";
 import { vitePlusConfig } from "@vizejs/vite-plugin/vite-plus";
 import { defineConfig } from "vite-plus";
 import { voidPlugin } from "void";
+import { ogImage } from "./og/plugin.ts";
 
 // voidVue() bundles @vitejs/plugin-vue; vitePlusConfig() swaps it for Vize's native SFC compiler.
 const vize = await vitePlusConfig({
-  plugins: [voidPlugin(), voidVue()],
+  plugins: [voidPlugin(), voidVue(), ogImage()],
   fmt: {
     ignorePatterns: ["pnpm-lock.yaml"],
     // Oxfmt formats the Vue files too.
