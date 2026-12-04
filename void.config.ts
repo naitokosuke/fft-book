@@ -23,7 +23,7 @@ export default defineConfig({
       { property: "og:url", content: `${SITE_URL}/` },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
-      // public/og.png: a 1200×630 capture of the top of the page
+      // og.png: the top of the page at 1200×630, rendered at build time by og/plugin.ts
       { property: "og:image", content: `${SITE_URL}/og.png` },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
