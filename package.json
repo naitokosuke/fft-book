@@ -18,12 +18,12 @@
   "devDependencies": {
     "@types/katex": "^0.16.8",
     "@vizejs/vite-plugin": "^0.749.0",
-    "@void/vue": "1.7.0",
+    "@void/vue": "1.13.1",
     "tsrs": "0.25.0-ts7.1.0-beta",
     "vite": "npm:@voidzero-dev/vite-plus-core@^1.5.1",
     "vite-plus": "^1.5.1",
     "vize": "^0.749.0",
-    "void": "1.7.0"
+    "void": "1.13.1"
   },
   "packageManager": "pnpm@12.18.0"
 }

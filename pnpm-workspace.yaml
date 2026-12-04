@@ -35,6 +35,13 @@ minimumReleaseAgeExclude:
   - "@tsrs/win32-arm64@0.25.0-ts7.1.0-beta"
   - "@tsrs/win32-x64@0.25.0-ts7.1.0-beta"
   - tsrs@0.25.0-ts7.1.0-beta
+  - "@void/deploy-cloudflare@1.13.1"
+  - "@void/deploy-core@1.13.1"
+  - "@void/edge@1.13.1"
+  - "@void/isr@1.13.1"
+  - "@void/platform@1.13.1"
+  - "@void/vue@1.13.1"
+  - void@1.13.1
 overrides:
   vite@*: npm:@voidzero-dev/vite-plus-core@^1.5.1
 peerDependencyRules:
