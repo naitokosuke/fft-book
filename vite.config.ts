@@ -27,6 +27,7 @@ const vize = await vitePlusConfig({
         // Chapters are named by number (01.vue …) and Void routes pages by file name (index.vue).
         "vue/multi-word-component-names": "off",
         "vue/component-definition-name-casing": "off",
+        "vue/component-file-name-casing": "off",
       },
       ruleOptions: {
         // Oxfmt owns formatting and writes void elements as `<input />`.
