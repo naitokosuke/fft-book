@@ -9,15 +9,15 @@
 .article .eq .katex {
   font-size: 1.42em;
 }
-.katex .sizing.reset-size6.size3,
+.katex .katex-sizing.reset-size6.size3,
 .katex .fontsize-ensurer.reset-size6.size3,
-.katex .sizing.reset-size6.size1,
+.katex .katex-sizing.reset-size6.size1,
 .katex .fontsize-ensurer.reset-size6.size1,
-.katex .sizing.reset-size6.size2,
+.katex .katex-sizing.reset-size6.size2,
 .katex .fontsize-ensurer.reset-size6.size2 {
   font-size: 0.82em;
 }
-.katex .sizing.reset-size3.size1,
+.katex .katex-sizing.reset-size3.size1,
 .katex .fontsize-ensurer.reset-size3.size1 {
   font-size: 1em;
 }
