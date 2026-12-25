@@ -43,7 +43,7 @@ minimumReleaseAgeExclude:
   - "@void/vue@1.13.1"
   - void@1.13.1
 overrides:
-  vite@*: npm:@voidzero-dev/vite-plus-core@^8.4.0
+  vite@*: npm:@voidzero-dev/vite-plus-core@^8.4.4001
 peerDependencyRules:
   allowedVersions:
     vite: "*"
