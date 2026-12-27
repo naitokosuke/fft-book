@@ -11,19 +11,19 @@
     "postinstall": "void prepare"
   },
   "dependencies": {
-    "hono": "^4.13.23",
-    "katex": "0.19.1",
-    "vue": "^3.5.47"
+    "hono": "^4.13.28",
+    "katex": "0.19.2",
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@vizejs/vite-plugin": "^0.935.0",
-    "@void/vue": "1.13.1",
-    "miniflare": "5.20261127.1-beta",
+    "@void/vue": "1.20.1",
+    "miniflare": "5.20261217.1",
     "tsrs": "0.25.0-ts7.1.0-beta",
     "vite": "npm:@voidzero-dev/vite-plus-core@^8.4.5000",
     "vite-plus": "^1.12.0",
     "vize": "^0.935.0",
-    "void": "1.13.1"
+    "void": "1.20.1"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.31.0"
 }
