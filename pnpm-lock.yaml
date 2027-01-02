@@ -189,8 +189,8 @@ importers:
   .:
     dependencies:
       hono:
-        specifier: ^4.13.28
-        version: 4.13.28
+        specifier: ^5.0.7
+        version: 5.0.7
       katex:
         specifier: 0.19.6
         version: 0.19.6
@@ -203,7 +203,7 @@ importers:
         version: 0.935.0(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(esbuild@0.28.2)(vite-plus@1.12.0(@types/node@26.6.11)(@vitest/ui@5.1.2)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(vue@3.5.48)
       '@void/vue':
         specifier: 1.22.0
-        version: 1.22.0(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.22.0(@cloudflare/workers-types@5.20261217.1)(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(arktype@3.0.2)(hono@4.13.28)(kysely@0.29.9)(valibot@1.5.0)(vitest@5.1.2)(vue@3.5.48)(workerd@1.20261217.1)(zod@4.6.7))(vue@3.5.48)
+        version: 1.22.0(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.22.0(@cloudflare/workers-types@5.20261217.1)(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(arktype@3.0.2)(hono@5.0.7)(kysely@0.29.9)(valibot@1.5.0)(vitest@5.1.2)(vue@3.5.48)(workerd@1.20261217.1)(zod@4.6.7))(vue@3.5.48)
       miniflare:
         specifier: 5.20261217.1
         version: 5.20261217.1(@types/node@26.6.11)
@@ -221,7 +221,7 @@ importers:
         version: 0.935.0(vue@3.5.48)
       void:
         specifier: 1.22.0
-        version: 1.22.0(@cloudflare/workers-types@5.20261217.1)(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(arktype@3.0.2)(hono@4.13.28)(kysely@0.29.9)(valibot@1.5.0)(vitest@5.1.2)(vue@3.5.48)(workerd@1.20261217.1)(zod@4.6.7)
+        version: 1.22.0(@cloudflare/workers-types@5.20261217.1)(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(arktype@3.0.2)(hono@5.0.7)(kysely@0.29.9)(valibot@1.5.0)(vitest@5.1.2)(vue@3.5.48)(workerd@1.20261217.1)(zod@4.6.7)
 
 packages:
 
@@ -2426,9 +2426,9 @@ packages:
     resolution: {integrity: sha512-CsNUt5x9LUdx6hnk/E2SZLsDyvfqANZSUq4+D3D8RzDJ2M+HDTIkF60ibS1vHaK55vzgiZw1bEPFG9yH7l33wA==}
     engines: {node: '>=12'}
 
-  hono@4.13.28:
-    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
-    engines: {node: '>=16.9.0'}
+  hono@5.0.7:
+    resolution: {integrity: sha512-YZ0M/t5liB3gN9ik2qzVucEixBVRT/Yv3RL4WrQH+LHD1Bkxk3GKaHJ+eAj+4LtLq+2rA1Ce2tsaO2pNW3e5nQ==}
+    engines: {node: '>=22.12.0'}
 
   iconv-lite@0.7.3:
     resolution: {integrity: sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==}
@@ -3484,13 +3484,13 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@hono/bun@1.0.3(hono@4.13.28)':
+  '@hono/bun@1.0.3(hono@5.0.7)':
     dependencies:
-      hono: 4.13.28
+      hono: 5.0.7
 
-  '@hono/deno@1.0.6(hono@4.13.28)':
+  '@hono/deno@1.0.6(hono@5.0.7)':
     dependencies:
-      hono: 4.13.28
+      hono: 5.0.7
 
   '@img/colour@1.1.0': {}
 
@@ -4150,11 +4150,11 @@ snapshots:
       '@void/deploy-core': 1.22.0
       pathslash: 0.1.0
 
-  '@void/vue@1.22.0(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.22.0(@cloudflare/workers-types@5.20261217.1)(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(arktype@3.0.2)(hono@4.13.28)(kysely@0.29.9)(valibot@1.5.0)(vitest@5.1.2)(vue@3.5.48)(workerd@1.20261217.1)(zod@4.6.7))(vue@3.5.48)':
+  '@void/vue@1.22.0(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(void@1.22.0(@cloudflare/workers-types@5.20261217.1)(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(arktype@3.0.2)(hono@5.0.7)(kysely@0.29.9)(valibot@1.5.0)(vitest@5.1.2)(vue@3.5.48)(workerd@1.20261217.1)(zod@4.6.7))(vue@3.5.48)':
     dependencies:
       '@vitejs/plugin-vue': 6.1.2(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(vue@3.5.48)
       vite: '@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)'
-      void: 1.22.0(@cloudflare/workers-types@5.20261217.1)(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(arktype@3.0.2)(hono@4.13.28)(kysely@0.29.9)(valibot@1.5.0)(vitest@5.1.2)(vue@3.5.48)(workerd@1.20261217.1)(zod@4.6.7)
+      void: 1.22.0(@cloudflare/workers-types@5.20261217.1)(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(arktype@3.0.2)(hono@5.0.7)(kysely@0.29.9)(valibot@1.5.0)(vitest@5.1.2)(vue@3.5.48)(workerd@1.20261217.1)(zod@4.6.7)
       vue: 3.5.48
 
   '@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1)':
@@ -4546,7 +4546,7 @@ snapshots:
 
   has-flag@5.0.1: {}
 
-  hono@4.13.28: {}
+  hono@5.0.7: {}
 
   iconv-lite@0.7.3:
     dependencies:
@@ -5092,7 +5092,7 @@ snapshots:
       '@typescript/typescript-win32-x64': 7.1.2
       vue: 3.5.48
 
-  void@1.22.0(@cloudflare/workers-types@5.20261217.1)(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(arktype@3.0.2)(hono@4.13.28)(kysely@0.29.9)(valibot@1.5.0)(vitest@5.1.2)(vue@3.5.48)(workerd@1.20261217.1)(zod@4.6.7):
+  void@1.22.0(@cloudflare/workers-types@5.20261217.1)(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(arktype@3.0.2)(hono@5.0.7)(kysely@0.29.9)(valibot@1.5.0)(vitest@5.1.2)(vue@3.5.48)(workerd@1.20261217.1)(zod@4.6.7):
     dependencies:
       '@cloudflare/build-output-utils': 1.0.5
       '@cloudflare/config': 1.3.1
@@ -5102,8 +5102,8 @@ snapshots:
       '@cloudflare/vite-plugin': 2.2.3(@types/node@26.6.11)(@voidzero-dev/vite-plus-core@8.4.5000(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))(workerd@1.20261217.1)
       '@cloudflare/workers-auth': 0.20.4(vitest@5.1.2)
       '@cloudflare/workers-utils': 0.67.1(vitest@5.1.2)
-      '@hono/bun': 1.0.3(hono@4.13.28)
-      '@hono/deno': 1.0.6(hono@4.13.28)
+      '@hono/bun': 1.0.3(hono@5.0.7)
+      '@hono/deno': 1.0.6(hono@5.0.7)
       '@napi-rs/keyring': 2.1.3
       '@void/deploy-cloudflare': 1.22.0
       '@void/deploy-core': 1.22.0
@@ -5123,7 +5123,7 @@ snapshots:
       esbuild: 0.28.2
       get-tsconfig: 4.14.8
       gray-matter: 4.0.3
-      hono: 4.13.28
+      hono: 5.0.7
       ignore: 7.0.18
       jiti: 2.7.0
       jose: 6.3.1
